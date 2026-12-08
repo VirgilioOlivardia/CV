@@ -85,8 +85,6 @@
 .cc-lang-switcher #lang-select {
   height: auto;
   padding: 0.25rem 0.5rem;
-  font-size: 0.8571em;
-  line-height: 1.5;
   background: transparent;
   color: #fff;
   border-color: rgba(255, 255, 255, 0.4);
@@ -104,4 +102,9 @@
     margin-left: 0;
     padding-left: 19px;
   }
+}
+
+/* Keep every menu label on a single line */
+.navbar-nav .nav-link {
+  white-space: nowrap;
 }
