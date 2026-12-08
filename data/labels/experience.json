@@ -1,4 +1,14 @@
 {
-  "en": { "title": "Work Experience", "resp": "Responsibilities", "achv": "Achievements" },
-  "es": { "title": "Experiencia Laboral", "resp": "Responsabilidades", "achv": "Logros" }
+  "en": {
+    "title": "Work Experience",
+    "resp": "Responsibilities",
+    "achv": "Achievements",
+    "at": "at"
+  },
+  "es": {
+    "title": "Experiencia Laboral",
+    "resp": "Responsabilidades",
+    "achv": "Logros",
+    "at": "en"
+  }
 }

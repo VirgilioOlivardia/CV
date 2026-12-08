@@ -1,5 +1,6 @@
 $(function () {
-  var currentLang = localStorage.getItem('cv-lang') || 'en';
+  var browserLang = ((navigator.language || 'en').toLowerCase().indexOf('es') === 0) ? 'es' : 'en';
+  var currentLang = localStorage.getItem('cv-lang') || browserLang;
   var L = {};  // labels:  L['about']['en']['title']
   var C = {};  // content: C['experience']['en'][0]
 
@@ -60,7 +61,8 @@ $(function () {
     $('#profile-photo').attr('src', p.photo);
     $('#profile-name').text(p.name);
     $('#profile-title').text(p.title);
-    $('#profile-cv-link').attr('href', p.cvUrl);
+    if (p.cvUrlen) $('#profile-cv-en').attr('href', p.cvUrlen);
+    if (p.cvUrles) $('#profile-cv-es').attr('href', p.cvUrles);
     $('#profile-downloadCVen').text(p.downloadCVen);
     $('#profile-downloadCVes').text(p.downloadCVes);
     $('#profile-social').html(p.socialLinks.map(function (link) {
@@ -151,13 +153,17 @@ $(function () {
     var items = C.experience[lang].map(function (entry) {
       var resp = L.experience[lang].resp;
       var achv = L.experience[lang].achv;
+      var at = L.experience[lang].at || 'at';
+      var company = (entry.companyUrl && entry.companyUrl !== '#')
+                  ? '<a href="' + entry.companyUrl + '" target="_blank" rel="noopener">' + entry.company + '</a>'
+                  : entry.company;
       var title = entry.role +
-                  ' <span class="text-muted font-weight-normal">at</span> ' +
-                  '<a href="' + entry.companyUrl + '">' + entry.company + '</a>';
+                  ' <span class="text-muted font-weight-normal">' + at + '</span> ' + company;
       var body  = '<p><strong>' + resp + ':</strong></p>' +
-                  buildHighlights(entry.responsibilities) +
-                  '<p><strong>' + achv + ':</strong></p>' +
-                  buildHighlights(entry.achievements);
+                  buildHighlights(entry.responsibilities);
+      if (entry.achievements && entry.achievements.length) {
+        body += '<p><strong>' + achv + ':</strong></p>' + buildHighlights(entry.achievements);
+      }
       return buildTimelineItem(title, entry.period, body);
     }).join('\n');
     $('#experience-entries').html('<div class="cc-timeline">' + items + '</div>');
@@ -218,6 +224,7 @@ $(function () {
 
   // ── Full render ───────────────────────────────────────────────────────────
   function render(lang) {
+    document.documentElement.lang = lang;
     applyLabels(lang);
     renderProfile(lang);
     renderAbout(lang);

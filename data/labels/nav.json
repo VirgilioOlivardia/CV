@@ -1,4 +1,22 @@
 {
-  "en": { "brand": "Curriculum Vitae", "about": "About", "skills": "Skills", "portfolio": "Cert.", "experience": "Experience", "contact": "Contact" },
-  "es": { "brand": "Curriculum Vitae", "about": "Sobre mí", "skills": "Habilidades", "portfolio": "Cert.", "experience": "Experiencia", "contact": "Contacto" }
+  "en": {
+    "brand": "Curriculum Vitae",
+    "about": "About",
+    "skills": "Skills",
+    "portfolio": "Cert.",
+    "experience": "Experience",
+    "contact": "Contact",
+    "education": "Education",
+    "references": "References"
+  },
+  "es": {
+    "brand": "Curriculum Vitae",
+    "about": "Sobre mí",
+    "skills": "Habilidades",
+    "portfolio": "Cert.",
+    "experience": "Experiencia",
+    "contact": "Contacto",
+    "education": "Educación",
+    "references": "Referencias"
+  }
 }

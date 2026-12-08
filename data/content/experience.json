@@ -1,6 +1,19 @@
 {
   "en": [
     {
+      "period": "August 2026 - Present",
+      "company": "Latinex",
+      "companyUrl": "https://www.latinexbolsa.com/es/",
+      "role": "Project Manager",
+      "responsibilities": [
+        "Lead the implementation of the Depend system to manage Latinclear, the securities custody center of the Panama Stock Exchange, with go-live planned for February 1, 2027.",
+        "Run the project with a hybrid, sprint-based methodology, acting as Project Manager and Scrum Master for an 8-person implementation team.",
+        "Coordinate data migration, integrations with other systems and compliance with the requirements of Panama's Securities Market Superintendence (SMV), using COBIT as part of the implementation.",
+        "Align the control, operations and accounting areas impacted by the new system."
+      ],
+      "achievements": []
+    },
+    {
       "period": "January 2025 - December 2025",
       "company": "Save the Children International",
       "companyUrl": "https://www.savethechildren.org/",
@@ -16,16 +29,16 @@
       ]
     },
     {
-      "period": "March 2022 - January 2025",
+      "period": "March 2022 - December 2024",
       "company": "Save the Children International",
       "companyUrl": "https://www.savethechildren.org/",
-      "role": "Regional Technology Development Specialist",
+      "role": "Regional Technology for Development Specialist",
       "responsibilities": [
         "Lead the implementation of global technology platforms for teams in the LAC region, coordinating international stakeholders and ensuring strategic alignment, achievement of objectives and regional adoption.",
         "Manage end-to-end technology initiatives using Agile and Waterfall methodologies, including planning, monitoring, supplier evaluation, risk management, and coordination of multidisciplinary teams.",
         "Design regional management and monitoring solutions using MicrosoftPowerAppsand executive dashboards in Power BI, strengthening the visibility of KPIs, strategic reporting, and data-driven decision-making."
       ],
-      "achievements":[
+      "achievements": [
         "I implemented a mobile learning app for migrant children in the US, in partnership with UNICEF and HIAS impacting more than 2,000 beneficiaries through a technological solution focused on interactive education.",
         "I managed more than 10 technology initiatives in sectors such as education, health and poverty reduction, ensuring successful execution and strategic visibility."
       ]
@@ -76,9 +89,46 @@
         "I led the development of the Strategic Technology Plan for the Electoral Tribunal of Panama, supporting its monitoring for 5 consecutive years.",
         "I led the strategic support to the Electoral Tribunal of Panama in the process of increasing the level of maturity in information security processes through the implementation of the ISM3 standard, strengthening the standardization and adoption of best practices in security processes."
       ]
-    }   
+    },
+    {
+      "period": "January 2008 - June 2009",
+      "company": "Senacyt",
+      "companyUrl": "https://www.senacyt.gob.pa/",
+      "role": "Project Manager",
+      "responsibilities": [
+        "Implemented Semantic Technology projects for National Strategic Systems in Government of Panama institutions."
+      ],
+      "achievements": []
+    },
+    {
+      "period": "March 2001 - December 2007",
+      "company": "Cable & Wireless Panama (+Móvil)",
+      "companyUrl": "https://www.masmovilpanama.com/",
+      "role": "Broadband Product Specialist · Project Manager · Systems Analyst",
+      "responsibilities": [
+        "Broadband Product Specialist (2006–2007): designed and financially justified promotions for the Freedom ADSL brand, coordinated marketing and analyzed market trends.",
+        "Project Manager (2004–2006): implemented the Mobile Postpaid and Prepaid Activation System and the Customer Service Support Web System, and delivered improvements to the Fixed Line Activation system.",
+        "Systems Analyst (2001–2004): SQL Server administration, Data Warehouse with Cognos, online payments, web reporting with Business Objects, and development in VS.Net and Genexus."
+      ],
+      "achievements": [
+        "President's Award (2007): recognition for outstanding employees with exceptional performance."
+      ]
+    }
   ],
   "es": [
+    {
+      "period": "Agosto 2026 - Actualidad",
+      "company": "Latinex",
+      "companyUrl": "https://www.latinexbolsa.com/es/",
+      "role": "Project Manager",
+      "responsibilities": [
+        "Liderar la implementación del sistema Depend para la gestión del centro de custodia de valores Latinclear, de la Bolsa de Valores de Panamá, con salida a producción planificada para el 1 de febrero de 2027.",
+        "Dirigir el proyecto con metodología híbrida basada en sprints, actuando como Project Manager y Scrum Master de un equipo de implementación de 8 personas.",
+        "Coordinar la migración de datos, las integraciones con otros sistemas y el cumplimiento de los requisitos de la Superintendencia del Mercado de Valores (SMV), utilizando COBIT como parte de la implementación.",
+        "Articular a las áreas de control, operaciones y contabilidad impactadas por el nuevo sistema."
+      ],
+      "achievements": []
+    },
     {
       "period": "Enero 2025 - Diciembre 2025",
       "company": "Save the Children International",
@@ -95,7 +145,7 @@
       ]
     },
     {
-      "period": "Marzo 2022 - Enero 2025",
+      "period": "Marzo 2022 - Diciembre 2024",
       "company": "Save the Children International",
       "companyUrl": "https://www.savethechildren.org/",
       "role": "Especialista Regional de Tecnología para el Desarrollo",
@@ -154,6 +204,30 @@
         "Lideré el desarrollo del Plan Estratégico TIC de Panamá Digital Hub 2016–2026 para CAPATEC, contribuyendo a la definición de iniciativas estratégicas para el ecosistema tecnológico nacional.",
         "Lideré el desarrollo del Plan Estratégico de tecnología para el Tribunal Electoral de Panamá, apoyando el seguimiento del mismo durante 5 años consecutivos.",
         "Lideré el acompañamiento estratégico al Tribunal Electoral de Panamá en el proceso de aumento del nivel de madurez en procesos de seguridad de la información mediante la implementación del estándar ISM3, fortaleciendo la estandarización y adopción de mejores prácticas en procesos de seguridad."
+      ]
+    },
+    {
+      "period": "Enero 2008 - Junio 2009",
+      "company": "Senacyt",
+      "companyUrl": "https://www.senacyt.gob.pa/",
+      "role": "Gerente de Proyectos",
+      "responsibilities": [
+        "Implementación de proyectos con Tecnología Semántica para Sistemas Estratégicos Nacionales en instituciones del Gobierno de Panamá."
+      ],
+      "achievements": []
+    },
+    {
+      "period": "Marzo 2001 - Diciembre 2007",
+      "company": "Cable & Wireless Panamá (+Móvil)",
+      "companyUrl": "https://www.masmovilpanama.com/",
+      "role": "Especialista de Producto Broadband · Gerente de Proyectos · Analista de Sistemas",
+      "responsibilities": [
+        "Especialista de Producto Broadband (2006–2007): diseño y sustentación financiera de promociones de la marca Freedom ADSL, coordinación de marketing y análisis de tendencias de mercado.",
+        "Gerente de Proyectos (2004–2006): implementación del Sistema de Activación Postpago y Prepago Móvil, del Sistema Web de Soporte a Servicio al Cliente y mejoras al sistema de Activación de Telefonía Fija.",
+        "Analista de Sistemas (2001–2004): administración de SQL Server, Data Warehouse con Cognos, pagos en línea, reportes web con Business Objects y desarrollo en VS.Net y Genexus."
+      ],
+      "achievements": [
+        "Premio Presidente (2007): reconocimiento a colaboradores sobresalientes por desempeño excepcional."
       ]
     }
   ]
